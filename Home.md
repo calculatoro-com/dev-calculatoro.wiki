@@ -13,3 +13,5 @@ https://calculatoro.com/salary-calculator
 https://calculatoro.com/period-calculator
 
 https://calculatoro.com/lottery-calculator
+
+![Online Free Calculator](https://calculatoro.com/images/Calculatoro-logo.webp)
